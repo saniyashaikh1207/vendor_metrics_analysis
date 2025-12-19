@@ -37,6 +37,17 @@ A Power BI dashboard was created to present:
 - Inventory and SKU optimization insights  
 
 The dashboard file is included in the repository.
+---
+## Dashboard Preview
+
+### Executive Summary
+![Executive Summary](dashboard_powerBI/screenshots/executive_summary.png)
+
+### Vendor Risk & Profitability
+![Vendor Risk & Profitability](dashboard_powerBI/screenshots/vendor_risk_profitability.png)
+
+### Inventory, SKU & Vendor Optimization
+![Inventory, SKU & Vendor Optimization](dashboard_powerBI/screenshots/inventory_optimization.png)
 
 ---
 
